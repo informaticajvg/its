@@ -1,0 +1,489 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+/* BODY -----*/
+body{
+    margin: auto;
+    width: 100%; /* usar todo el ancho en pantalla pequeña */
+    max-width: 960px; /* ancho de diseño de escritorio original */
+    min-width: 320px; /* evitar que el diseño se haga demasiado estrecho */
+    background-color: #ccc;
+    /*background-image: url("../img/1714795606432.jpg");*/
+    background-image: url("../img/1714795606432-editado.jpg");
+    background-repeat: repeat-x;
+    background-size: 100%; /* Me pone la imagen de fondo al ancho de la pantalla o página - chequear*/
+    /*background-size: cover;*/ /* Para que la imagen de fondo ocupe el tamaño total de la página*/
+    box-sizing: border-box;
+}
+
+#movimientos_literarios{
+    background-image: url("../movimientos_literarios/fondo/literature-background-92fp11fia8k0a6yq.jpg");
+    background-repeat: repeat-x;
+    background-size: 100%;
+}
+
+#fondo-radio{
+    background-image: url("../acap_radio/radio_estudio.jpg");
+    background-repeat: repeat-x;
+    background-size: 100%;
+}
+
+#fondo-revista{
+    background-image: url("../img/2025/trello.PNG");
+    background-repeat: repeat-x;
+    background-size: 100%;
+}
+
+#fondo-aaci{
+    background-image: url("../ingles/—Pngtree—english\ language\ day\ with\ educational_16449371.png");
+    background-repeat: repeat-x;
+    background-size: 100%;
+}
+
+/* HEADER -----*/
+header{
+    background-color: red;
+    height: 300px;
+    /*background-image: url("../img/1714795606322.jpg");*/
+    /*background-size: cover;*/
+    /*background-image: url("../img/portadas/SKEREE.jpg");*/
+    background-size: 100%;
+}
+
+#UTN-Header{
+    background-image: url("../certificaciones_utn/maxresdefault.webp");
+}
+
+#header-revista{
+    background-image: url("../img/2025/issuu-alternativas.png");
+}
+
+#Literatio-Header{
+    background-image: url("../movimientos_literarios/7ab73cdb25c0a2e0e21735f7fc0ae3f4.gif");
+}
+
+#header-aaci{
+    background-image: url("../ingles/—Pngtree—a\ quill\ writing\ across\ time_16322429.jpg");
+}
+
+#header-acap-radio{
+    background-image: url("../acap_radio/Captura1.PNG");
+}
+
+header{
+    display: flex; /* layout horizontal en escritorio */
+    align-items: center;
+}
+
+.logo img{
+    /* height: 200px; */ /* tamaño fijo antiguo, no usar como único control responsive */
+    /* margin-right: 20px; */ /* espaciado fijo antiguo */
+    max-width: 100%; /* imagen se ajusta al ancho del contenedor */
+    max-height: 200px; /* límite de altura en pantallas grandes */
+    height: auto;
+    margin-right: 20px; /* espacio derecho en diseño de escritorio */
+}
+
+.logo{
+    /*background-color: coral;*/
+    display: flex;
+    align-items: center;
+    color: rgb(0, 0, 0);
+    font-size: 30px;
+}
+
+/* marquee -----*/
+#marquee{
+    background-color: white;
+}
+
+/* NAV -----*/
+nav{
+    background-color: rgb(40, 52, 218);
+    /* width: 960px; */ /* ancho fijo antiguo, no usar en móviles */
+    width: 100%; /* ocupar todo el ancho disponible */
+    max-width: 960px; /* limitar el ancho en pantallas grandes */
+    margin: 0 auto;
+    border-color: rgb(0, 0, 0);
+    border-style: solid;
+    border-width: 3px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+nav a{
+    text-decoration: none; /*Quitar subrayado al enlace*/
+    font-size: 30px;
+    font-family: sans-serif;
+    margin: 10px;
+    color: rgb(255, 255, 255);
+}
+
+/* Efecto ilimunado en los enlaces del menú */
+nav a:hover{
+    background-color: rgb(208, 222, 235); /* Color que va a tomar el texto del menú al pasar el puntero por arriba*/
+    color: #ae181f;
+}
+
+nav h1{
+    color: white;
+}
+
+/* ASIDE -----*/
+aside{
+    background-color: rgb(255, 255, 255);
+    /*width: 300px;*/
+    width: 240px; /* ancho fijo de escritorio, mantiene diseño original */
+    /*width: 100%;*/ /* ancho adaptable solo en móvil via media query */
+    /*height: 500px;*/ /*si se deja fijo loos articulos se salen de lugar*/
+    height: 100%;
+    float: left; /* columna izquierda en escritorio */
+    padding: 5px;
+}
+
+aside h2{
+    background-color: #000;
+    color: white;
+}
+
+/* MAIN -----*/
+main{
+    background-color: rgb(255, 255, 255);
+    color: rgb(255, 255, 255);
+    /*width: 600px;*/
+    width: 700px; /* ancho fijo de escritorio, mantiene diseño original */
+    /*width: 100%;*/ /* ancho adaptable solo en móvil via media query */
+    /*height: 500px;*/ /*si se deja fijo loos articulos se salen de lugar*/
+    height: 100%;
+    float: right; /* columna derecha en escritorio */
+    padding: 5px;
+}
+
+main h1{
+    text-align: center; /* Para centrar el texto de bienvenidos a nuestra página web */
+}
+
+main tr{
+    width: 100%;
+    border: 3px solid #ccc;
+}
+
+/* ARTICLE -----*/
+article{
+    background-color: rgba(210, 235, 247, 0.993);
+    margin: 5px;
+    padding: 10px;
+    color: black;
+}
+
+/* TABLE -----*/
+table{
+    width: 100%;
+}
+
+img{
+    max-width: 100%; /* Desactivado para probar las 6 imagenes de colores */
+    /*height: auto;*/ /* Desactivado para probar las 6 imagenes de colores */
+    
+}
+
+figure{
+    background-color: rgb(233, 191, 172);
+}
+
+/* Inicio Imagen Centrada a partir de un contenedor */
+.imagen{
+    width: 500px;
+}
+
+.contenedor{
+    text-align: center;
+}
+/* Fin Imagen Centrada a partir de un contenedor */
+
+/* FOOTER */
+footer{
+    background-color: rgb(40, 52, 218);
+    /* width: 960px; */ /* ancho fijo antiguo, no usar en móviles */
+    width: 100%; /* ocupar todo el ancho disponible */
+    max-width: 960px; /* limitar el ancho en pantallas grandes */
+    height: 100%;
+    display: inline-block; /* Con esta propiedad a diferencia del display: flex me permite que el footer esté abajo y que el texto quede centrado con text-align: center*/
+    text-align: center;
+    color: rgb(255, 255, 255);
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+/* INICIO - Estilos básicos para el footer */
+footer {
+    /*background-color: #f1f1f1;*/ /* Ya está definido más arriba */
+    /*padding: 20px;*/ /* Si está activo el footer es más largo*/
+    /*text-align: center;*/ /* Ya está definido más arriba */
+    border-top: 10px solid #ccc;
+}
+/*.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}*/
+/*.footer-content p {
+    margin: 0;
+    color: #333;
+}*/
+.social-links a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #dfd3d3;
+}
+.social-links a:hover {
+    text-decoration: underline;
+}
+/* FIN - Estilos básicos para el footer */
+
+form{
+    background-color: plum;
+}
+
+
+/*INICIO - Secciones 1, 2 y 3 de la página principal "index.html*/
+#contenido1{
+    background-color: rgb(201, 255, 151);
+    /*height: 150px;*/
+    margin: 10px;
+}
+
+#revista-contenido1{
+    background-color: rgb(201, 255, 151);
+    margin: 10px;
+}
+
+#contenido2{
+    background-color: rgb(77, 79, 201);
+    /*height: 150px;*/
+    margin: 10px;
+}
+
+#contenido3{
+    background-color: rgb(240, 196, 103);
+    /*height: 150px;*/
+    margin: 10px;
+}
+
+#contenido3:hover{
+    background-color: rgb(205, 221, 61);
+    height: 150px;
+}
+/*FIN - Secciones 1, 2 y 3 de la página principal "index.html*/
+
+
+
+
+
+/* Estilos del <div class="social"> */
+.social {
+    position: fixed; /* Hacemos que la posición en pantalla sea fija para que siempre se muestre en pantalla*/
+    left: 0; /* Establecemos la barra en la izquierda */
+    top: 200px; /* Bajamos la barra 200px de arriba a abajo */
+    z-index: 2000; /* Utilizamos la propiedad z-index para que no se superponga algún otro elemento como sliders, galerías, etc */
+}
+
+    .social ul {
+        list-style: none;
+    }
+
+    .social ul li a {
+        display: inline-block;
+        color:#fff;
+        background: #000;
+        padding: 10px 15px;
+        text-decoration: none;
+        -webkit-transition:all 500ms ease;
+        -o-transition:all 500ms ease;
+        transition:all 500ms ease; /* Establecemos una transición a todas las propiedades */
+    }
+
+    .social ul li .icon-facebook {background:#3b5998;} /* Establecemos los colores de cada red social, aprovechando su class */
+    .social ul li .icon-twitter {background: #00abf0;}
+    .social ul li .icon-googleplus {background: #d95232;}
+    .social ul li .icon-pinterest {background: #ae181f;}
+    .social ul li .icon-mail {background: #666666;}
+
+    .social ul li a:hover {
+        background: #000; /* Cambiamos el fondo cuando el usuario pase el mouse */
+        padding: 10px 30px; /* Hacemos mas grande el espacio cuando el usuario pase el mouse */
+    }
+
+
+/* INICIO - Estilo de portadas de las revistas */
+#revista{
+    display: grid;
+    /* grid-template-columns: repeat(6, 1fr); */ /* columnas fijas antiguas, no usar en móvil */
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); /* columnas flexibles que se adaptan al ancho */
+    width: 100%; /* ocupar todo el ancho disponible */
+    max-width: 960px; /* ancho máximo en escritorio */
+    min-height: 200px;
+    margin: 5px auto;
+    align-items: center;
+    grid-gap: 20px;
+    background-color: white;
+}
+
+#revista img{
+    width: 100%;
+    transition: all 300ms;
+    position: relative;
+}
+
+#revista img:hover{
+    transform: scale(1.15);
+} /* FIN - Estilo de portadas de las revistas */
+
+
+
+/* Estilos para la galería de imágenes en la página index.html */
+.galeria{
+    display: flex;
+    flex-wrap: wrap;
+    /*gap: 16px;*/
+    gap: 7px;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.galeria-img{
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3 ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.galeria-img:hover{
+    transform: scale(1.07);
+    box-shadow: 0 8px 24px rgb(0, 0, 0,0.2);
+    rotate: 5deg;
+}
+/* Fin de los estilos para la galería de imágenes en la página index.html */
+
+@media (max-width: 960px) {
+    body,
+    nav,
+    footer,
+    #revista {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    header {
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .logo {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* Ajustes móviles para el logo dentro del header */
+    .logo img {
+        height: auto;
+        max-width: 100%;
+        margin-right: 0; /* eliminar margen derecho en pantallas pequeñas */
+    }
+
+    nav a {
+        display: block;
+        margin: 8px 0;
+        font-size: 20px;
+    }
+
+    aside,
+    main {
+        float: none;
+        width: 100%;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    #revista {
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+        grid-gap: 10px;
+    }
+
+    .galeria-img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+/*Inicio - Portada animada de la página principal index.html*/
+#header-index{
+    animation: Sofi 15s infinite ease; 
+   
+}
+
+@keyframes Sofi {
+            /* Imagen 1: Azul */
+            0%, 25% {
+                background-image: url('../img/portadas/SKEREE.jpg');
+                opacity: 1;
+            }
+
+            /* Transición a Imagen 2: Verde */
+            30% { opacity: 0.9; }
+            33%, 58% {
+                /* background-image: url('../img/portadas/9521f4_8c363cccd2e84579a8184cda23a49247~mv2.webp'); */
+                background-image: url(../img/portadas/468002111_122122569626519327_1831775211578800113_n.jpg);
+                opacity: 1;
+            }
+
+            /* Transición a Imagen 3: Púrpura */
+            63% { opacity: 0.9; }
+            66%, 91% {
+                background-image: url('../img/portadas/itsfrentev1.png');
+                opacity: 1;
+            }
+
+            /* Vuelve a Imagen 1 */
+            95% { opacity: 0.9; }
+            100% {
+                background-image: url('../img/portadas/portada.png');
+                opacity: 1;
+            }
+        }
+
+        #its{
+            color: rgb(255, 255, 255);
+            text-shadow: black 2px 5px;
+        }
+/*Fin - Portada animada de la página principal index.html*/
+
+/* Inicio de los estilos para las imágenes fijas en la parte inferior de la pantalla */   
+.fixed-images {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    z-index: 100;
+    pointer-events: none;
+}
+
+.img-left {
+    width: 150px;
+    height: 150px;
+}
+
+.img-right {
+    width: 150px;
+    height: 150px;
+}
+/* Fin de los estilos para las imágenes fijas en la parte inferior de la pantalla */
